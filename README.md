@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://github.com/mert848/mert848/blob/main/Kedy.png" alt="mert 15 the coder" width="100%">
 </p>
@@ -29,13 +28,12 @@ I specialize in building enterprise-grade dedicated hardware AI clusters, orches
 
 ### 🚀 future & ongoing projects
 
-#### 🖥️ Multi-Model Enterprise AI Cluster & Local Server Infrastructure (1.17T+ Parameters)
-Architecting a high-density physical datacenter rack ($15.4K+ infrastructure) running an orchestrated multi-model local AI cluster (1.17+ Trillion total parameters) across 3 TB DDR5 ECC RAM and enterprise GPU compute:
-- **Coding & Systems Architecture**: **DeepSeek-R1 (671B MoE)** dedicated to heavy software engineering, game engine architecture, and complex C++/Python development.
-- **Cyber Security & Reverse Engineering**: **Llama-3.1-405B** for red-teaming, vulnerability research, exploit analysis, and low-level code auditing.
-- **Real-Time Conversational AI**: **Dolphin-2.9.2-Qwen2.5 (72B)** for ultra-fast, unrestricted daily interaction, logic execution, and general assistant tasks.
-- **Visual & Image Generation**: **FLUX.1-dev (12B)** nodes integrated via ComfyUI & custom API wrappers for high-fidelity photorealistic visual generation.
-- **Datacenter Hardware Stack**: Powered by Dual-Node Dell PowerEdge Enterprise Servers (3 TB DDR5 RAM total), AMD Ryzen 9 9950X GPU Compute Nodes, RTX 4080 Super, 48 TB ZFS Storage Shelf, Ubiquiti UDM-SE 10GbE networking, and Wi-Fi 7 BE98 Pro Router.
+#### 🖥️ Multi-Model Enterprise AI Cluster & Local Datacenter Rack
+Architecting a high-density bare-metal datacenter rack engineered to concurrently host, route, and orchestrate heterogeneous open-source AI models across 3 TB DDR5 ECC RAM and high-performance GPU compute nodes:
+- **Pro-Tier Software Engineering & System Architecture**: Utilizing **32B–72B and massive MoE parameter architectures** optimized for complex C++, Rust, Python development, engine-level code synthesis, and low-level system debugging (Pro-class local coding capability).
+- **High-Throughput Reasoning & Security Audit**: Deploying **8B–70B parameter models** for low-latency reasoning, threat intelligence, vulnerability auditing, and real-time interactive tasks (Flash-speed continuous inference).
+- **Next-Gen Photorealistic Visual Pipelines**: Running **12B and 6.6B parameter visual generation models** deployed on dedicated GPU acceleration nodes via ComfyUI & custom API wrappers for high-fidelity image generation and LoRA rendering.
+- **Enterprise Bare-Metal Hardware Stack**: Powered by Dual-Node **Dell PowerEdge R760 Enterprise Servers** (3 TB DDR5 ECC RAM total), Custom **5U RackChoice GPU Node** (AMD Ryzen 9 9950X + 128 GB DDR5 RAM + NVIDIA GeForce RTX 5070 Ti), **Dell Compellent SC220/SC200 SAS Shelf** with 24x Enterprise SAS SSDs (48 TB ZFS Storage), Ubiquiti UDM-SE 10GbE networking, and Wi-Fi 7 Asus ROG Rapture GT-BE98 Pro Router.
 
 <br>
 
